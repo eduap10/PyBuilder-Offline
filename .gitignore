@@ -1,0 +1,22 @@
+# Componentes offline e dados locais
+/models/*
+!/models/README.md
+/runtime/
+/downloads/
+/dist/
+/projects/
+/data/
+/config.json
+/PREPARACAO_OK*
+/SHA256SUMS.txt
+*.gguf
+*.ggml
+*.part
+*.zip
+*.exe
+*.dll
+*.pdb
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
