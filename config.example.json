@@ -1,0 +1,7 @@
+{
+  "appPort": 8765,
+  "enginePort": 8766,
+  "contextSize": 8192,
+  "threads": 4,
+  "gpuLayers": 0
+}
